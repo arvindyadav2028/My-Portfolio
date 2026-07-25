@@ -1,0 +1,25 @@
+/* ── variables.css ── */
+:root {
+  --color-primary:    #eb4a4a;
+  --color-primary-hover: #cf3a3a;
+  --color-accent:     #CDDC39;
+  --color-text:       #ffffff;
+  --color-text-muted: #969696;
+  --color-text-dim:   #595a71;
+  --color-bg:         #000000;
+  --color-bg-card:    rgba(42, 43, 56, 0.3);
+  --color-download:   #da705a;
+  --color-dribble:    #f15151;
+  --color-footer-line:#45e551;
+  --color-responsibilities: #ff6e64;
+  --color-tech-bg:    rgb(45 46 212 / 10%);
+  --color-skill-card: #171e2f;
+
+  --font-body:   TT-Commons-Regular, sans-serif;
+  --font-book:   Circular-Std-Book, sans-serif;
+  --font-bold:   Mark-Pro-Bold, sans-serif;
+
+  --radius-card:    3rem;
+  --radius-project: 7.3rem;
+  --radius-skill:   7.3rem;
+}

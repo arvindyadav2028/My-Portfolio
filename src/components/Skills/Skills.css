@@ -1,0 +1,108 @@
+/* ── Skills.css  (about.component) ── */
+
+/* ════════════════════════════════════════
+   DESKTOP (default)
+════════════════════════════════════════ */
+.about-section .profile-headline { position: relative; color: #ffffff; padding: 140px 0; }
+.about-section .profile-headline h2 {
+  font-family: Mark-Pro-Bold, sans-serif; font-size: 84px; line-height: 84px;
+}
+.about-section .profile-headline h2 .difrence { color: #eb4a4a; }
+
+.about-section .about-me {
+  text-align: right; font-size: 22px; line-height: 28px;
+  padding: 10px 0 100px; color: #737171;
+}
+
+.about-section .skilss-heading { margin-bottom: 50px; }
+.about-section .skilss-heading h3 { font-size: 32px; }
+
+.about-section .skilss { display: flex; margin-bottom: 100px; overflow: hidden; }
+.about-section .skilss ul { display: flex; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; gap: 0; }
+.about-section .skilss li { display: inline-flex; width: 240px; }
+.about-section .skilss li .skill-card {
+  background: #171e2f; padding: 15px 25px;
+  border-radius: 7.3rem; margin: 15px 0;
+  display: flex; align-items: center; gap: 8px;
+  white-space: nowrap;
+}
+.about-section .skilss li .skill-card .icon { width: 20px; height: 20px; margin: 0.2em; flex-shrink: 0; }
+.about-section .skilss li .skill-card .icon img { width: 20px; height: 20px; object-fit: contain; }
+
+.lines-container {
+  width: 100%; height: 100vh; background: black;
+  display: flex; justify-content: center; align-items: center;
+}
+.lines-container svg { width: 90%; height: 100%; }
+.lines-container path { stroke-linecap: round; }
+
+/* ════════════════════════════════════════
+   LARGE DESKTOP (1400px+)
+════════════════════════════════════════ */
+@media (min-width: 1400px) {
+  .about-section .profile-headline h2 { font-size: 96px; line-height: 96px; }
+  .about-section .skilss li { width: 260px; }
+}
+
+/* ════════════════════════════════════════
+   TABLET LANDSCAPE (992px–1199px)
+════════════════════════════════════════ */
+@media (max-width: 1199px) {
+  .about-section { padding: 0 15px; }
+  .about-section .profile-headline { padding: 100px 0 80px; }
+  .about-section .profile-headline h2 { font-size: 68px; line-height: 72px; }
+  .about-section .about-me { font-size: 20px; padding: 10px 0 70px; }
+  .about-section .skilss li { width: 210px; }
+  .about-section .skilss li .skill-card { padding: 12px 18px; font-size: 16px; }
+  .lines-container { height: 70vh; }
+}
+
+/* ════════════════════════════════════════
+   TABLET PORTRAIT (768px–991px)
+════════════════════════════════════════ */
+@media (max-width: 991px) {
+  .about-section .profile-headline { padding: 70px 0 50px; }
+  .about-section .profile-headline h2 { font-size: 54px; line-height: 60px; }
+  .about-section .about-me { font-size: 18px; padding: 10px 0 50px; text-align: left; }
+  .about-section .skilss-heading h3 { font-size: 26px; }
+  .about-section .skilss li { width: 190px; }
+  .about-section .skilss li .skill-card { padding: 10px 15px; font-size: 15px; }
+  .lines-container { height: 50vh; }
+}
+
+/* ════════════════════════════════════════
+   MOBILE (≤767px)
+════════════════════════════════════════ */
+@media (max-width: 767px) {
+  .about-section { padding: 0 15px; }
+
+  /* Stack the two columns vertically */
+  .about-section .row { flex-direction: column; }
+  .about-section .row > [class*='col-'] { width: 100%; }
+
+  .about-section .profile-headline { padding: 50px 0 30px; }
+  .about-section .profile-headline h2 { font-size: 42px; line-height: 48px; }
+
+  .about-section .about-me { text-align: left; font-size: 16px; padding: 10px 0 30px; line-height: 1.6; }
+
+  /* lines animation: smaller height on mobile */
+  .lines-container { height: 300px; }
+
+  .about-section .skilss-heading { margin-bottom: 30px; }
+  .about-section .skilss-heading h3 { font-size: 22px; }
+  .about-section .skilss { margin-bottom: 50px; }
+  .about-section .skilss ul { gap: 0; justify-content: flex-start; }
+  .about-section .skilss li { width: 180px; }
+  .about-section .skilss li .skill-card { padding: 10px 14px; font-size: 14px; margin: 10px 0; }
+  .about-section .skilss li .skill-card .icon { width: 18px; height: 18px; }
+}
+
+/* ════════════════════════════════════════
+   MOBILE SMALL (≤479px)
+════════════════════════════════════════ */
+@media (max-width: 479px) {
+  .about-section .profile-headline h2 { font-size: 34px; line-height: 40px; }
+  .about-section .skilss li { width: 160px; }
+  .about-section .skilss li .skill-card { padding: 8px 12px; font-size: 13px; border-radius: 5rem; }
+  .lines-container { height: 220px; }
+}

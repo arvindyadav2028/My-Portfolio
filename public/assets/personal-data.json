@@ -1,0 +1,44 @@
+[
+  {
+    "profile": [
+      {
+        "name": "Arvind Yadav",
+        "email": "arvindyadav.20062005@gmail.com",
+        "phone": "7049693070",
+        "linkedin": "https://www.linkedin.com/in/arvindyadav.2028",
+        "twitter": "https://x.com/Arvind_",
+        "desc": "My Description"
+      }
+    ],
+    "education": [
+      {
+        "post-diploma": "Post Graduate Diploma In Web Designing",
+        "post-graduation": "Post Graduation",
+        "graduation": "Graduation"
+      }
+    ],
+    "institution": [
+      { "id": 1, "institution-name": "Government Polytechnic Lucknow", "address": "Lucknow", "course": "PGDWD" },
+      { "id": 2, "institution-name": "Mahatma Gandhi Kashi Vidyapith", "address": "Varansi",  "course": "PG" }
+    ],
+    "skills": [
+      { "id": 1,  "skil": "Angular",          "img": "assets/images/angulars_icon.png",  "alt": "Angular Img"  },
+      { "id": 2,  "skil": "Reactjs",          "img": "assets/images/react-icon.png",     "alt": "Reactjs Img"  },
+      { "id": 3,  "skil": "Javascript",       "img": "assets/images/javascript_icon.png","alt": ""             },
+      { "id": 4,  "skil": ".Net Web API",     "img": "assets/images/asp-dotnet.png",     "alt": ""             },
+      { "id": 5,  "skil": "C#",               "img": "assets/images/c.png",              "alt": ""             },
+      { "id": 6,  "skil": "MySQL",            "img": "assets/images/sql.png",            "alt": ""             },
+      { "id": 7,  "skil": "HTML",             "img": "assets/images/html-5.png",         "alt": ""             },
+      { "id": 8,  "skil": "CSS3",             "img": "assets/images/css_icon.png",       "alt": ""             },
+      { "id": 9,  "skil": "SASS CSS",         "img": "assets/images/sass_icon.png",      "alt": ""             },
+      { "id": 10, "skil": "Less Css",         "img": "assets/images/less_icon.png",      "alt": ""             },
+      { "id": 11, "skil": "Restful API",      "img": "assets/images/API_icon.png",       "alt": ""             },
+      { "id": 12, "skil": ".Net Web API",     "img": "assets/images/asp-dotnet.png",     "alt": ""             },
+      { "id": 13, "skil": "Angular Material", "img": "assets/images/material_icon.png",  "alt": ""             },
+      { "id": 14, "skil": "Kendo UI",         "img": "assets/images/kendoui_icon.png",   "alt": ""             },
+      { "id": 15, "skil": "Git",              "img": "assets/images/git.png",            "alt": ""             },
+      { "id": 16, "skil": "Bootstrap",        "img": "assets/images/bootstrap_icon.png", "alt": ""             },
+      { "id": 17, "skil": "GSAP",             "img": "assets/images/gsap_icon.png",      "alt": ""             }
+    ]
+  }
+]

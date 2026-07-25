@@ -1,0 +1,44 @@
+[
+  {
+    "profile": [
+      {
+        "name": "Arvind Yadav",
+        "email": "arvindyadav.20062005@gmail.com",
+        "phone": "7049693070",
+        "linkedin": "https://www.linkedin.com/in/arvindyadav.2028",
+        "twitter": "https://x.com/Arvind_",
+        "desc": "Full Stack Developer | MERN Stack | Java"
+      }
+    ],
+    "education": [
+      {
+        "post-diploma": "B.Tech — Computer Science & Engineering",
+        "post-graduation": "Post Graduation",
+        "graduation": "Graduation"
+      }
+    ],
+    "institution": [
+      { "id": 1, "institution-name": "Lakshmi Narain College of Technology (LNCT)", "address": "Bhopal, MP", "course": "B.Tech CSE" },
+      { "id": 2, "institution-name": "Kendriya Vidyalaya, Harda", "address": "Harda, MP", "course": "Class XII" }
+    ],
+    "skills": [
+      { "id": 1,  "skil": "React.js",      "img": "assets/images/react-icon.png",       "alt": "React" },
+      { "id": 2,  "skil": "Node.js",       "img": "assets/images/nodejs-icon.png",      "alt": "Node.js" },
+      { "id": 3,  "skil": "MongoDB",       "img": "assets/images/mongodb-icon.png",     "alt": "MongoDB" },
+      { "id": 4,  "skil": "Express.js",    "img": "assets/images/express-icon.png",     "alt": "Express" },
+      { "id": 5,  "skil": "JavaScript",    "img": "assets/images/javascript_icon.png",  "alt": "JavaScript" },
+      { "id": 6,  "skil": "Java",          "img": "assets/images/java-icon.png",        "alt": "Java" },
+      { "id": 7,  "skil": "JavaFX",        "img": "assets/images/javafx-icon.png",      "alt": "JavaFX" },
+      { "id": 8,  "skil": "MySQL",         "img": "assets/images/sql.png",              "alt": "MySQL" },
+      { "id": 9,  "skil": "HTML5",         "img": "assets/images/html-5.png",           "alt": "HTML5" },
+      { "id": 10, "skil": "CSS3",          "img": "assets/images/css_icon.png",         "alt": "CSS3" },
+      { "id": 11, "skil": "Tailwind CSS",  "img": "assets/images/tailwind-icon.png",    "alt": "Tailwind" },
+      { "id": 12, "skil": "Git",           "img": "assets/images/git.png",              "alt": "Git" },
+      { "id": 13, "skil": "REST API",      "img": "assets/images/API_icon.png",         "alt": "REST API" },
+      { "id": 14, "skil": "JWT",           "img": "assets/images/jwt-icon.png",         "alt": "JWT" },
+      { "id": 15, "skil": "Bootstrap",     "img": "assets/images/bootstrap_icon.png",   "alt": "Bootstrap" },
+      { "id": 16, "skil": "Tesseract OCR", "img": "assets/images/ocr-icon.png",         "alt": "Tesseract" },
+      { "id": 17, "skil": "JDBC",          "img": "assets/images/jdbc-icon.png",        "alt": "JDBC" }
+    ]
+  }
+]

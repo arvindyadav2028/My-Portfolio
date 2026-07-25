@@ -1,0 +1,266 @@
+/* ── Hero.css  (home.component) ── */
+
+/* ════════════════════════════════════════
+   DESKTOP (default, 992px+)
+════════════════════════════════════════ */
+
+/* Inner profile section — position context */
+.profile-section .profile-section {
+  position: relative; min-height: 850px; overflow: visible;
+}
+.profile-section .profile-section::after { content: ''; display: table; clear: both; }
+.profile-section > .row { align-items: stretch; }
+.profile-section > .row > .col-md-8,
+.profile-section > .row > .col-md-4 { position: relative; }
+
+/* Profile image — floated right, gives container height */
+.profile-section .profile-section .profile-img {
+  display: block; width: 85%; float: right; position: relative; z-index: 1;
+}
+.profile-section .profile-section .profile-img img { width: 100%; display: block; }
+
+/* Headline — absolute top-left */
+.profile-section .profile-section .profile-headline {
+  position: absolute; top: 110px; left: 0; color: #ffffff; z-index: 2;
+}
+.profile-section .profile-section .profile-headline h2 {
+  font-family: Mark-Pro-Bold, sans-serif; font-size: 54px; line-height: 72px;
+}
+.profile-section .profile-section .profile-headline h2 .profile-name { color: #eb4a4a; }
+.profile-section .profile-section .profile-headline h3 { margin: 20px 0; font-size: 22px; }
+.profile-section .profile-section .profile-headline button {
+  min-width: 150px; padding: 4px 5px 4px 12px;
+  text-align: left; border-radius: 10px; font-size: 18px;
+}
+.profile-section .profile-section .profile-headline button .right-arrow {
+  display: inline-block; width: 30px; height: 32px;
+  background: rgb(241 110 110); border-radius: 6px; padding: 1px 5px; float: right;
+}
+.profile-section .profile-section .profile-headline button .right-arrow img { width: 100%; }
+
+/* Social icons */
+.profile-section .profile-section .connect-on-social-media {
+  position: absolute; top: 430px; left: 0;
+  margin: 0; padding: 0; list-style: none; z-index: 2;
+}
+.profile-section .profile-section .connect-on-social-media li a { display: block; margin: 25px 0; }
+.profile-section .profile-section .connect-on-social-media li a img { width: 28px; }
+.profile-section .profile-section .connect-on-social-media li a img.big-icon { width: 22px; }
+
+/* Dribbble */
+.profile-section .profile-section .dribble-icon {
+  position: absolute; bottom: 40px; left: 100px; z-index: 2;
+}
+.profile-section .profile-section .dribble-icon a {
+  color: #f15151; font-size: 20px; text-decoration: none;
+}
+.profile-section .profile-section .dribble-icon a img { width: 45px; }
+
+/* Right col */
+.profile-section .profile-description {
+  padding-top: 150px; color: #ffffff; position: relative; height: 100%;
+}
+.profile-section .profile-description h4 { color: #d85344; font-size: 22px; }
+.profile-section .profile-description p   { font-size: 22px; color: #969696; }
+.profile-section .profile-description .download-btn {
+  color: #da705a; font-size: 20px; text-decoration: none;
+  vertical-align: middle; line-height: 30px;
+  border-bottom: 2px solid #da705a; padding-bottom: 2px;
+  display: inline-block; margin-top: 25px;
+}
+.profile-section .profile-description .download-btn img { width: 20px; }
+.profile-section .profile-description .chat-btn {
+  position: fixed; bottom: 15px; right: 50px;
+  font-size: 18px; cursor: pointer; z-index: 9;
+}
+
+/* Work section */
+.profile-section .work-hard { position: relative; min-height: 100px; }
+.profile-section .work-hard .palning-icon {
+  position: absolute; bottom: 15px; left: 0; height: 85px; width: 85px;
+}
+.profile-section .work-hard .palning-icon img { width: 100%; }
+
+/* Project preview boxes */
+.profile-section .project-box {
+  border-radius: 2rem; margin: 2rem 0; width: 100%; height: 20rem;
+  background-size: cover; position: relative; overflow: hidden;
+}
+.profile-section .project-box img {
+  border-radius: 2rem; position: absolute; top: 0; left: 0;
+  transition: opacity .3s; right: 0; margin: 0 auto; width: 100%; height: 100%; object-fit: cover;
+}
+.profile-section .project-box .projectb-description {
+  position: absolute; width: 100%; height: 100%;
+  text-align: center; display: flex; align-items: center; justify-content: center;
+  border-radius: 2rem; background: rgb(29,37,88,0.7);
+}
+.profile-section .project-box .projectb-description h3 { font-size: 40px; margin: 0; }
+
+/* Chat */
+.chat-container {
+  width: 100%; max-width: 400px; height: 500px;
+  border: 1px solid rgba(42,43,55,0.42); border-radius: 20px;
+  display: flex; flex-direction: column;
+  position: fixed; bottom: 0; right: 15px; z-index: 999;
+}
+.chat-box {
+  flex: 1; padding: 10px; overflow-y: auto;
+  background-color: #090910; border-radius: 20px 20px 0 0;
+}
+.user-message {
+  max-width: 70%; margin: 10px 0; padding: 10px;
+  border-radius: 20px 20px 0 20px; display: inline-block;
+  background-color: #a53636; color: white; word-break: break-word;
+}
+.bot-message {
+  max-width: 70%; margin: 10px 0; padding: 10px;
+  border-radius: 20px 20px 20px 0; float: right;
+  background-color: #303030; word-break: break-word;
+}
+.input-container {
+  display: flex; padding: 10px; background-color: #12121e;
+  border-top: 1px solid rgba(42,43,55,0.42); border-radius: 0 0 18px 18px;
+}
+.input-container input {
+  background: #12121e; flex: 1; padding: 10px;
+  border: 1px solid #161616; border-radius: 5px; color: #ffffff; font-size: 14px;
+}
+.input-container input:focus, .input-container input:hover { outline: none; }
+.input-container button { padding: 10px 15px; margin-left: 10px; border: none; border-radius: 15px; cursor: pointer; }
+
+/* ════════════════════════════════════════
+   LARGE DESKTOP (1400px+)
+════════════════════════════════════════ */
+@media (min-width: 1400px) {
+  .profile-section .profile-section { min-height: 900px; }
+  .profile-section .profile-section .profile-headline h2 { font-size: 60px; line-height: 78px; }
+  .profile-section .profile-section .connect-on-social-media { top: 460px; }
+}
+
+/* ════════════════════════════════════════
+   LAPTOP (1200px–1399px)
+════════════════════════════════════════ */
+@media (max-width: 1399px) {
+  .profile-section .profile-section .profile-headline { left: 115px; }
+  .profile-section .profile-section .connect-on-social-media { left: 50px; }
+}
+
+/* ════════════════════════════════════════
+   TABLET LANDSCAPE (992px–1199px)
+════════════════════════════════════════ */
+@media (max-width: 1199px) {
+  .profile-section .profile-section { min-height: 750px; }
+  .profile-section .profile-section .profile-headline { left: 80px; top: 80px; }
+  .profile-section .profile-section .profile-headline h2 { font-size: 44px; line-height: 58px; }
+  .profile-section .profile-section .profile-headline h3 { font-size: 18px; margin: 14px 0; }
+  .profile-section .profile-section .profile-headline button { font-size: 16px; }
+  .profile-section .profile-section .connect-on-social-media { top: 360px; left: 30px; }
+  .profile-section .profile-section .connect-on-social-media li a { margin: 18px 0; }
+  .profile-section .profile-section .dribble-icon { left: 60px; }
+  .profile-section .profile-description { padding-top: 100px; }
+  .profile-section .profile-description h3 { font-size: 20px; }
+  .profile-section .profile-description p  { font-size: 18px; }
+}
+
+/* ════════════════════════════════════════
+   TABLET PORTRAIT (768px–991px)
+════════════════════════════════════════ */
+@media (max-width: 991px) {
+  /* Switch from absolute layout to normal flow */
+  .profile-section .profile-section { min-height: unset; overflow: hidden; }
+  .profile-section .profile-section .profile-img { width: 100%; float: none; display: block; }
+
+  .profile-section .profile-section .profile-headline {
+    position: relative; top: auto; left: auto;
+    padding: 30px 20px 20px;
+  }
+  .profile-section .profile-section .profile-headline h2 { font-size: 42px; line-height: 52px; }
+  .profile-section .profile-section .profile-headline h3 { font-size: 18px; margin: 12px 0; }
+  .profile-section .profile-section .profile-headline button { font-size: 16px; min-width: 130px; }
+
+  .profile-section .profile-section .connect-on-social-media {
+    position: relative; top: auto; left: auto;
+    display: flex; flex-direction: row; gap: 20px;
+    padding: 10px 20px; margin: 0;
+  }
+  .profile-section .profile-section .connect-on-social-media li a { margin: 0; }
+
+  .profile-section .profile-section .dribble-icon {
+    position: relative; bottom: auto; left: auto;
+    padding: 10px 20px 20px;
+  }
+
+  .profile-section .profile-description { padding-top: 30px; padding-bottom: 30px; }
+  .profile-section .profile-description h4 { font-size: 18px; }
+  .profile-section .profile-description h3 { font-size: 18px; }
+  .profile-section .profile-description p  { font-size: 16px; }
+
+  .profile-section .work-hard { margin-top: 30px; padding: 0 15px; }
+  .profile-section .work-hard .palning-icon { position: relative; bottom: auto; }
+
+  .profile-section .project-box { height: 16rem; }
+  .profile-section .project-box .projectb-description h3 { font-size: 28px; }
+
+  .profile-section .chat-btn { right: 20px; }
+  .chat-container { right: 10px; max-width: 340px; }
+}
+
+/* ════════════════════════════════════════
+   MOBILE LARGE (576px–767px)
+════════════════════════════════════════ */
+@media (max-width: 767px) {
+  .profile-section > .row { flex-direction: column; }
+  .profile-section > .row > [class*='col-'] { width: 100%; }
+
+  .profile-section .profile-section .profile-img { width: 100%; }
+  .profile-section .profile-section .profile-headline {
+    position: relative; top: auto; left: auto; padding: 24px 15px 16px;
+  }
+  .profile-section .profile-section .profile-headline h2 { font-size: 38px; line-height: 48px; }
+  .profile-section .profile-section .profile-headline h3 { font-size: 17px; }
+
+  .profile-section .profile-section .connect-on-social-media {
+    position: relative; top: auto; left: auto;
+    display: flex; flex-direction: row; flex-wrap: wrap;
+    gap: 16px; padding: 10px 15px;
+  }
+  .profile-section .profile-section .connect-on-social-media li a { margin: 0; }
+
+  .profile-section .profile-section .dribble-icon {
+    position: relative; bottom: auto; left: auto; padding: 10px 15px 20px;
+  }
+  .profile-section .profile-section .dribble-icon a { font-size: 16px; }
+
+  .profile-section .profile-description { padding: 20px 15px 30px; }
+  .profile-section .profile-description h4 { font-size: 16px; }
+  .profile-section .profile-description h3 { font-size: 17px; line-height: 1.4; }
+  .profile-section .profile-description p  { font-size: 15px; line-height: 1.6; }
+  .profile-section .profile-description .download-btn { font-size: 16px; }
+
+  .profile-section .work-hard { margin-top: 20px; padding: 0 15px; }
+  .profile-section .work-hard .palning-icon { position: relative; bottom: auto; width: 60px; height: 60px; }
+  .profile-section .exp-title { font-size: 22px; padding: 0 15px; }
+
+  .project-short-desc { padding: 0 15px; }
+  .project-short-desc .row { flex-direction: column; }
+  .project-short-desc .row > [class*='col-'] { width: 100%; }
+  .profile-section .project-box { height: 14rem; margin: 1rem 0; }
+  .profile-section .project-box .projectb-description h3 { font-size: 24px; }
+
+  .chat-container { width: calc(100vw - 30px); right: 15px; max-width: none; }
+}
+
+/* ════════════════════════════════════════
+   MOBILE SMALL (≤479px)
+════════════════════════════════════════ */
+@media (max-width: 479px) {
+  .profile-section .profile-section .profile-headline h2 { font-size: 32px; line-height: 42px; }
+  .profile-section .profile-section .profile-headline h3 { font-size: 15px; }
+  .profile-section .profile-section .profile-headline button { font-size: 15px; min-width: 120px; }
+  .profile-section .profile-description h3 { font-size: 15px; }
+  .profile-section .profile-description p  { font-size: 14px; }
+  .profile-section .project-box { height: 12rem; }
+  .profile-section .project-box .projectb-description h3 { font-size: 20px; }
+  .chat-container { width: calc(100vw - 20px); right: 10px; height: 420px; }
+}

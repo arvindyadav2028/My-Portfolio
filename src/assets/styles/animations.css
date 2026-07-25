@@ -1,0 +1,11 @@
+/* ── animations.css ── */
+
+/* Logo circular text rotation */
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+/* Chatbot toggle */
+.showChatbot { position: relative; }
+.showChatbot .chat-btn { bottom: 505px !important; }
+.hideChatbot .chat-container { display: none; }
